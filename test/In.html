@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Professionals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        secondary: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            200: '#ddd6fe',
+                            300: '#c4b5fd',
+                            400: '#a78bfa',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            800: '#5b21b6',
+                            900: '#4c1d95',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .roadmap-card {
+            transition: all 0.3s ease;
+        }
+        .roadmap-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-pill {
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover {
+            background-color: rgba(14, 165, 233, 0.1);
+        }
+        .nav-pill.active {
+            background-color: rgba(14, 165, 233, 0.2);
+            border-left: 4px solid #0ea5e9;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="mb-12 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-primary-800 mb-4">24-Week Tech Career Roadmaps</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Structured learning paths to launch your career in software development, cybersecurity, AI, and more</p>
+        </header>
+
+        <!-- Navigation Pills -->
+        <div class="flex overflow-x-auto pb-4 mb-8 scrollbar-hide">
+            <div class="flex space-x-2">
+                <a href="#software-dev" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">Software Developer</a>
+                <a href="#cybersecurity" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">Cybersecurity</a>
+                <a href="#mobile-dev" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">Mobile Developer</a>
+                <a href="#game-dev" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">Game Developer</a>
+                <a href="#ai-engineer" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">AI Engineer</a>
+                <a href="#ai-agent" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">AI Agent Developer</a>
+                <a href="#it-pro" class="nav-pill px-4 py-2 rounded-full bg-white border border-gray-200 text-sm font-medium whitespace-nowrap">IT Professional</a>
+            </div>
+        </div>
+
+        <!-- Software Developer Roadmap -->
+        <section id="software-dev" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-primary-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">Software Developer Roadmap</h2>
+                </div>
+                
+                <div class="mb-6">
+                    <span class="inline-block bg-primary-100 text-primary-800 text-sm font-semibold px-3 py-1 rounded-full">Main Language Options:</span>
+                    <span class="ml-2 text-gray-700">Python / JavaScript / Java / C++</span>
+                </div>
+                
+                <!-- Weeks 1-4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 1–4: Foundations & Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Learn syntax, variables, data types, operators, loops, conditionals, functions</li>
+                        <li>Setup IDE (VS Code / IntelliJ / PyCharm) and Git</li>
+                        <li>Practice small programs (calculator, number guessing, basic I/O)</li>
+                        <li>Learn basic CLI/terminal commands</li>
+                    </ul>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                        <span class="font-semibold text-blue-800">DSA:</span> Start with easy problems on arrays and strings (10 problems)
+                    </div>
+                </div>
+                
+                <!-- Weeks 5-8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 5–8: Object-Oriented Programming + Git Mastery</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Master classes, objects, inheritance, polymorphism, encapsulation</li>
+                        <li>Understand OOP principles (SOLID)</li>
+                        <li>Git: commit, branch, merge, pull requests, GitHub workflow</li>
+                        <li>Build simple OOP projects (bank account, student management)</li>
+                    </ul>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                        <span class="font-semibold text-blue-800">DSA:</span> Practice stack, queue, recursion, linked lists (40 problems)
+                    </div>
+                </div>
+                
+                <!-- Weeks 9-12 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 9–12: Advanced DSA + File Handling + Databases</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>DSA: Sorting, searching, hash maps, sets</li>
+                        <li>File handling: read/write files (.txt, JSON, CSV)</li>
+                        <li>SQL basics: CRUD, joins, indexes</li>
+                        <li>Optional: NoSQL intro (MongoDB basics)</li>
+                        <li>Build mini-project with file + DB (e.g. inventory system)</li>
+                    </ul>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                        <span class="font-semibold text-blue-800">DSA:</span> Solve 50 problems including sorting and searching algorithms
+                    </div>
+                </div>
+                
+                <!-- Weeks 13-16 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 13–16: Build Real Projects & APIs</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Build CLI and/or desktop apps (password manager, to-do list, expense tracker)</li>
+                        <li>Build simple REST APIs (using Flask, Express, or Java Spring Boot)</li>
+                        <li>Learn to debug, write tests, and document code</li>
+                        <li>Deploy a small project on GitHub or free hosting</li>
+                    </ul>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                        <span class="font-semibold text-blue-800">DSA:</span> Trees, binary trees, BFS/DFS graph traversal (60 problems)
+                    </div>
+                </div>
+                
+                <!-- Weeks 17-20 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 17–20: Computer Science Core & System Design Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Operating Systems basics: processes, threads, memory management</li>
+                        <li>Networking basics: HTTP, TCP/IP, DNS</li>
+                        <li>Database design & transactions</li>
+                        <li>Intro to system design (scaling, load balancing)</li>
+                        <li>Start practicing mock interviews & whiteboard problems</li>
+                    </ul>
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-100">
+                        <span class="font-semibold text-blue-800">DSA:</span> Dynamic programming, greedy algorithms (70 problems)
+                    </div>
+                </div>
+                
+                <!-- Weeks 21-24 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Week 21–24: Interview Prep & Advanced Topics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Practice coding interviews daily (LeetCode, HackerRank)</li>
+                        <li>Revise all DSA topics and projects</li>
+                        <li>Behavioral interview preparation</li>
+                        <li>Learn advanced Git, CI/CD basics, Docker intro (optional)</li>
+                        <li>Build a final capstone project showcasing your skills</li>
+                    </ul>
+                </div>
+                
+                <!-- Summary Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-primary-700 border-b pb-2">Summary Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Weeks</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus Areas</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Outcomes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–4</td>
+                                    <td class="px-6 py-4">Language Basics, CLI, Git, Easy DSA</td>
+                                    <td class="px-6 py-4">Write programs, basic problem-solving</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–8</td>
+                                    <td class="px-6 py-4">OOP, Git workflows, Intermediate DSA</td>
+                                    <td class="px-6 py-4">Understand OOP, manage code versions</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–12</td>
+                                    <td class="px-6 py-4">File I/O, DB, Advanced DSA</td>
+                                    <td class="px-6 py-4">Handle data, build mini DB apps</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–16</td>
+                                    <td class="px-6 py-4">Projects, APIs, Testing, Deployment</td>
+                                    <td class="px-6 py-4">Build real apps, deploy code</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">17–20</td>
+                                    <td class="px-6 py-4">CS Core, System Design, Mock Interviews</td>
+                                    <td class="px-6 py-4">Understand CS concepts, start interviews</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">21–24</td>
+                                    <td class="px-6 py-4">Interview Prep, Advanced Tools, Capstone</td>
+                                    <td class="px-6 py-4">Get ready for job interviews</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Tips -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Tips for Success</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Spend <strong>1–2 hours daily</strong> coding & learning</li>
+                                    <li>Solve DSA problems <strong>3-4 days per week</strong></li>
+                                    <li>Build <strong>small projects weekly</strong> to apply concepts</li>
+                                    <li>Use GitHub to track and showcase your work</li>
+                                    <li>Join coding communities or find study partners</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cybersecurity Roadmap -->
+        <section id="cybersecurity" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-red-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">Cybersecurity Engineer Roadmap</h2>
+                </div>
+                
+                <!-- Weeks 1-4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 1–4: Fundamentals of IT & Networking</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Learn computer hardware, operating systems basics (Linux & Windows)</li>
+                        <li>Understand TCP/IP, DNS, HTTP/S, VPN, firewalls</li>
+                        <li>Basic Linux commands and shell scripting</li>
+                        <li>Set up a lab environment (VirtualBox, Kali Linux)</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://www.comptia.org/" target="_blank" class="text-red-600 hover:underline">CompTIA IT Fundamentals</a>, 
+                        <a href="https://www.freecodecamp.org/news/computer-networking-basics/" target="_blank" class="text-red-600 hover:underline">Networking Basics</a>
+                    </div>
+                </div>
+                
+                <!-- Weeks 5-8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 5–8: Security Basics & Cryptography</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Learn principles of confidentiality, integrity, availability (CIA triad)</li>
+                        <li>Understand common vulnerabilities (OWASP Top 10)</li>
+                        <li>Basic cryptography: symmetric/asymmetric encryption, hashing, certificates</li>
+                        <li>Hands-on with tools: Wireshark, Nmap, OpenSSL</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://owasp.org/www-project-top-ten/" target="_blank" class="text-red-600 hover:underline">OWASP Top 10</a>, 
+                        <a href="https://cryptobook.nakov.com/" target="_blank" class="text-red-600 hover:underline">Cryptography Book</a>
+                    </div>
+                </div>
+                
+                <!-- Weeks 9-12 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 9–12: System & Network Security</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Learn system hardening, patch management, user permissions</li>
+                        <li>Firewalls, IDS/IPS (Snort), VPN setup</li>
+                        <li>Penetration testing basics & methodology</li>
+                        <li>Begin learning ethical hacking with Kali Linux tools</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://www.cybrary.it/course/penetration-testing-and-ethical-hacking/" target="_blank" class="text-red-600 hover:underline">Cybrary Penetration Testing</a>
+                    </div>
+                </div>
+                
+                <!-- Weeks 13-16 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 13–16: Advanced Penetration Testing & Incident Response</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Deep dive into exploit development and vulnerability scanning</li>
+                        <li>Learn Metasploit Framework</li>
+                        <li>Incident detection, logging, and response procedures</li>
+                        <li>Forensics basics</li>
+                        <li>Start Capture The Flag (CTF) challenges</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://www.offensive-security.com/pwk-oscp/" target="_blank" class="text-red-600 hover:underline">OSCP Prep</a>, 
+                        <a href="https://tryhackme.com/" target="_blank" class="text-red-600 hover:underline">TryHackMe</a>
+                    </div>
+                </div>
+                
+                <!-- Weeks 17-20 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 17–20: Security Automation & Programming</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Learn Python for cybersecurity scripting</li>
+                        <li>Automate tasks: scanning, monitoring, reporting</li>
+                        <li>Basic API security and web app security testing</li>
+                        <li>Container security basics (Docker)</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://automatetheboringstuff.com/" target="_blank" class="text-red-600 hover:underline">Automate the Boring Stuff with Python</a>
+                    </div>
+                </div>
+                
+                <!-- Weeks 21-24 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Week 21–24: Certification Prep & Career Skills</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700 mb-4">
+                        <li>Prepare for certifications like CompTIA Security+, CEH, or OSCP</li>
+                        <li>Soft skills: communication, report writing, ethics</li>
+                        <li>Build a portfolio of CTF write-ups, labs, and projects</li>
+                        <li>Networking: join cybersecurity communities and forums</li>
+                    </ul>
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <span class="font-semibold text-red-800">Resources:</span> 
+                        <a href="https://www.comptia.org/certifications/security" target="_blank" class="text-red-600 hover:underline">CompTIA Security+</a>, 
+                        <a href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/" target="_blank" class="text-red-600 hover:underline">CEH</a>
+                    </div>
+                </div>
+                
+                <!-- Summary Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-red-700 border-b pb-2">Summary Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Weeks</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus Areas</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Outcomes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–4</td>
+                                    <td class="px-6 py-4">IT Fundamentals, Networking</td>
+                                    <td class="px-6 py-4">Understand core IT & network concepts</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–8</td>
+                                    <td class="px-6 py-4">Security Basics, Cryptography</td>
+                                    <td class="px-6 py-4">Learn foundational security principles</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–12</td>
+                                    <td class="px-6 py-4">System & Network Security</td>
+                                    <td class="px-6 py-4">Apply security tools & hardening techniques</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–16</td>
+                                    <td class="px-6 py-4">Penetration Testing, Incident Response</td>
+                                    <td class="px-6 py-4">Hands-on ethical hacking skills</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">17–20</td>
+                                    <td class="px-6 py-4">Security Automation, Scripting</td>
+                                    <td class="px-6 py-4">Automate security workflows using Python</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">21–24</td>
+                                    <td class="px-6 py-4">Certification Prep, Career Building</td>
+                                    <td class="px-6 py-4">Prepare for certs & professional development</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Tips -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Tips for Success</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Practice daily in lab environments (Kali Linux, virtual machines)</li>
+                                    <li>Participate in online CTFs and hacking challenges</li>
+                                    <li>Document your learning & projects on GitHub or blogs</li>
+                                    <li>Engage with cybersecurity communities (Reddit, Discord, Twitter)</li>
+                                    <li>Keep up to date with security news & emerging threats</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile Developer Roadmap -->
+        <section id="mobile-dev" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-purple-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">Mobile App Developer Roadmap</h2>
+                </div>
+                
+                <!-- Weeks 1-4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 1–4: Programming Fundamentals & Environment Setup</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn basics of programming (choose one): Java, Kotlin (Android) or Swift (iOS)</li>
+                        <li>Understand variables, data types, control flow, functions</li>
+                        <li>Setup IDEs: Android Studio (Android), Xcode (iOS)</li>
+                        <li>Write simple console programs</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 5-8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 5–8: UI Basics & App Components</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn UI layout basics (XML for Android, Storyboards/SwiftUI for iOS)</li>
+                        <li>Understand Activities/Fragments (Android) or ViewControllers (iOS)</li>
+                        <li>Basic event handling and user input</li>
+                        <li>Create simple apps: calculator, quiz, to-do list</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 9-12 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 9–12: Data Storage & Networking</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn local data storage: SharedPreferences/UserDefaults, SQLite, Room</li>
+                        <li>Basics of networking: REST API calls, JSON parsing</li>
+                        <li>Use libraries like Retrofit (Android) or URLSession (iOS)</li>
+                        <li>Build apps with data persistence and API calls</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 13-16 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 13–16: Advanced UI & User Experience</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn animations, gestures, custom views</li>
+                        <li>Implement navigation (Navigation Components for Android, Navigation Controller for iOS)</li>
+                        <li>Use design principles and material design / human interface guidelines</li>
+                        <li>Build polished apps with smooth UX</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 17-20 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 17–20: Background Processing & App Architecture</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn threading, background tasks, async programming</li>
+                        <li>Study app architecture patterns: MVVM, MVC, MVP</li>
+                        <li>Use dependency injection and unit testing basics</li>
+                        <li>Refactor apps to follow architecture best practices</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 21-24 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Week 21–24: Publishing & Advanced Topics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn app signing, release builds, publishing on Play Store / App Store</li>
+                        <li>Push notifications, analytics, crash reporting</li>
+                        <li>Integrate third-party SDKs (Google Maps, Firebase, etc.)</li>
+                        <li>Build and publish a complete app as your portfolio project</li>
+                    </ul>
+                </div>
+                
+                <!-- Summary Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-purple-700 border-b pb-2">Summary Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Weeks</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus Areas</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Outcomes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–4</td>
+                                    <td class="px-6 py-4">Programming Basics, IDE Setup</td>
+                                    <td class="px-6 py-4">Write basic code, understand dev environment</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–8</td>
+                                    <td class="px-6 py-4">UI Components & Layouts</td>
+                                    <td class="px-6 py-4">Build simple interactive apps</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–12</td>
+                                    <td class="px-6 py-4">Data Storage & Networking</td>
+                                    <td class="px-6 py-4">Handle data persistence and APIs</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–16</td>
+                                    <td class="px-6 py-4">Advanced UI & UX</td>
+                                    <td class="px-6 py-4">Polished app UI with animations and navigation</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">17–20</td>
+                                    <td class="px-6 py-4">Background Tasks & Architecture</td>
+                                    <td class="px-6 py-4">Build maintainable and performant apps</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">21–24</td>
+                                    <td class="px-6 py-4">Publishing & Advanced Features</td>
+                                    <td class="px-6 py-4">Publish apps and integrate advanced SDKs</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Tips -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Tips for Success</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Practice coding daily and build mini projects</li>
+                                    <li>Follow official Android and iOS developer docs</li>
+                                    <li>Join developer forums and communities for support</li>
+                                    <li>Test apps on real devices regularly</li>
+                                    <li>Publish apps even if basic — build a portfolio</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Developer Roadmap -->
+        <section id="game-dev" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-green-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">Game Developer Roadmap</h2>
+                </div>
+                
+                <!-- Weeks 1-4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 1–4: Programming Fundamentals & Math Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn a programming language: C++ or C# (commonly used in game dev)</li>
+                        <li>Understand variables, control flow, functions, OOP concepts</li>
+                        <li>Study math essentials: vectors, matrices, linear algebra basics</li>
+                        <li>Practice basic coding exercises and algorithms</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 5-8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 5–8: Introduction to Game Engines</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Choose a game engine: Unity (C#) or Unreal Engine (C++)</li>
+                        <li>Learn engine basics: scenes, assets, components, scripting</li>
+                        <li>Create simple projects: move an object, player input, simple animations</li>
+                        <li>Explore physics basics in the engine</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 9-12 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 9–12: Game Mechanics & Design Patterns</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Implement core game mechanics: player movement, collisions, health</li>
+                        <li>Learn game design patterns: Singleton, State, Observer</li>
+                        <li>Explore event-driven programming</li>
+                        <li>Build small gameplay demos (e.g., platformer, shooter basics)</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 13-16 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 13–16: Graphics, Animation & Audio</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Understand 2D/3D graphics pipeline basics</li>
+                        <li>Implement animations and particle effects</li>
+                        <li>Learn to import and control audio assets</li>
+                        <li>Optimize game assets and performance basics</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 17-20 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 17–20: Advanced Topics & Multiplayer Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn AI basics: pathfinding, decision making</li>
+                        <li>Implement basic networking/multiplayer features</li>
+                        <li>Understand shaders and materials</li>
+                        <li>Work on more complex game projects</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 21-24 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Week 21–24: Polishing & Publishing</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Debugging and profiling your games</li>
+                        <li>Build menus, UI, save/load systems</li>
+                        <li>Publish games on platforms like itch.io, Steam</li>
+                        <li>Create a portfolio showcasing your best games</li>
+                    </ul>
+                </div>
+                
+                <!-- Summary Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-green-700 border-b pb-2">Summary Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Weeks</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus Areas</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Outcomes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–4</td>
+                                    <td class="px-6 py-4">Programming & Math Basics</td>
+                                    <td class="px-6 py-4">Strong foundation in code & math for games</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–8</td>
+                                    <td class="px-6 py-4">Game Engine Basics</td>
+                                    <td class="px-6 py-4">Build simple interactive scenes</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–12</td>
+                                    <td class="px-6 py-4">Game Mechanics & Design</td>
+                                    <td class="px-6 py-4">Implement core gameplay features</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–16</td>
+                                    <td class="px-6 py-4">Graphics, Animation, Audio</td>
+                                    <td class="px-6 py-4">Create immersive game experiences</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">17–20</td>
+                                    <td class="px-6 py-4">Advanced & Multiplayer</td>
+                                    <td class="px-6 py-4">Introduce AI and networking</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">21–24</td>
+                                    <td class="px-6 py-4">Polishing & Publishing</td>
+                                    <td class="px-6 py-4">Release games and build portfolio</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Tips -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Tips for Success</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Practice coding regularly with game-specific challenges</li>
+                                    <li>Build small playable demos often</li>
+                                    <li>Join game dev communities and forums</li>
+                                    <li>Participate in game jams to gain experience</li>
+                                    <li>Keep a portfolio with source code and playable builds</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Engineer Roadmap -->
+        <section id="ai-engineer" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-indigo-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">AI Engineer Roadmap</h2>
+                </div>
+                
+                <!-- Step 1 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">1. Programming Languages</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>✅ Python (Most used in AI)</li>
+                        <li>✅ JavaScript (for AI web apps)</li>
+                        <li>✅ C++ (for high-performance AI apps)</li>
+                        <li>✅ Java (for scalable AI systems)</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">2. Math Foundations</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Linear Algebra (Vectors, Matrices, Eigenvalues)</li>
+                        <li>Probability & Statistics (Bayes Theorem, Gaussian)</li>
+                        <li>Calculus (Derivatives, Gradients, Chain Rule)</li>
+                        <li>Discrete Mathematics (Graphs, Logic, Sets)</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">3. Data Structures and Algorithms (DSA)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Arrays, Linked Lists, Trees, Graphs</li>
+                        <li>Sorting, Searching, Greedy, DP, BFS/DFS</li>
+                        <li>Time & Space Complexity (Big O)</li>
+                        <li>Practice: LeetCode, HackerRank, Codeforces</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">4. Machine Learning (ML)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Supervised Learning: Linear & Logistic Regression, SVM</li>
+                        <li>Unsupervised Learning: K-means, PCA</li>
+                        <li>Model Evaluation: Confusion Matrix, Accuracy, F1 Score</li>
+                        <li>Libraries: scikit-learn, NumPy, pandas</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">5. Deep Learning (DL)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Neural Networks (Perceptron, MLP)</li>
+                        <li>Convolutional Neural Networks (CNNs)</li>
+                        <li>Recurrent Neural Networks (RNNs, LSTM)</li>
+                        <li>Frameworks: TensorFlow, PyTorch, Keras</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 6 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">6. Natural Language Processing (NLP)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Text Preprocessing (Tokenization, Stopwords)</li>
+                        <li>Word Embeddings (Word2Vec, GloVe, BERT)</li>
+                        <li>Sentiment Analysis, Chatbots, Translation</li>
+                        <li>Tools: NLTK, spaCy, Transformers</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 7 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">7. Projects (AI Practice)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Face Recognition System</li>
+                        <li>Spam Detection Model</li>
+                        <li>Image Classifier (e.g. Cat vs Dog)</li>
+                        <li>Chatbot using Transformers</li>
+                        <li>Stock Price Prediction</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">8. Tools & Technologies</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Jupyter Notebooks, Google Colab</li>
+                        <li>Docker for ML model packaging</li>
+                        <li>Git & GitHub for version control</li>
+                        <li>MLflow, Weights & Biases for model tracking</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 9 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">9. Deployment</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>FastAPI / Flask to build AI APIs</li>
+                        <li>Deploy models on AWS, GCP, Azure</li>
+                        <li>Docker + Kubernetes for scalable deployment</li>
+                        <li>Streamlit / Gradio for UI</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 10 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">10. Optional Advanced Topics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Reinforcement Learning (Q-Learning, DQN)</li>
+                        <li>GANs (Generative Adversarial Networks)</li>
+                        <li>Large Language Models (LLMs like GPT, Claude, etc.)</li>
+                        <li>Prompt Engineering & AI Agents</li>
+                    </ul>
+                </div>
+                
+                <!-- Weekly Learning Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-indigo-700 border-b pb-2">📊 Weekly Learning Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Week</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Goal</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–2</td>
+                                    <td class="px-6 py-4">Python + Git</td>
+                                    <td class="px-6 py-4">Basic Programming, Version Control</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">3–4</td>
+                                    <td class="px-6 py-4">Math + DSA</td>
+                                    <td class="px-6 py-4">Linear Algebra, Probability, Algorithms</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–6</td>
+                                    <td class="px-6 py-4">ML Basics</td>
+                                    <td class="px-6 py-4">Regression, Classification, Evaluation</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">7–8</td>
+                                    <td class="px-6 py-4">Deep Learning</td>
+                                    <td class="px-6 py-4">Neural Networks, CNNs, PyTorch</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–10</td>
+                                    <td class="px-6 py-4">NLP</td>
+                                    <td class="px-6 py-4">Text Processing, BERT, Transformers</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">11–12</td>
+                                    <td class="px-6 py-4">Projects</td>
+                                    <td class="px-6 py-4">Build ML/DL-based AI apps</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–14</td>
+                                    <td class="px-6 py-4">Deployment</td>
+                                    <td class="px-6 py-4">API with Flask, Deploy on cloud</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">15+</td>
+                                    <td class="px-6 py-4">Advanced AI</td>
+                                    <td class="px-6 py-4">LLMs, RL, GANs, Prompt Engineering</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Resources -->
+                <div class="bg-indigo-50 border-l-4 border-indigo-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-indigo-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-indigo-800">Resources</h3>
+                            <div class="mt-2 text-sm text-indigo-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Books: "Hands-On ML with Scikit-Learn, Keras, TensorFlow"</li>
+                                    <li>Courses: Andrew Ng's ML & Deep Learning, Fast.ai</li>
+                                    <li>Practice: Kaggle, Hugging Face, GitHub Projects</li>
+                                    <li>Certifications: Google AI, AWS ML, TensorFlow Developer</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Agent Developer Roadmap -->
+        <section id="ai-agent" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-pink-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">AI Agent Developer Roadmap</h2>
+                </div>
+                
+                <!-- Step 1 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 1: Programming Foundations (Weeks 1–4)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Master <code class="bg-gray-100 px-1 py-0.5 rounded">Python</code> (Essential for AI agents)</li>
+                        <li>Learn <code class="bg-gray-100 px-1 py-0.5 rounded">JavaScript</code> for UI and web-based agents</li>
+                        <li>Understand <code class="bg-gray-100 px-1 py-0.5 rounded">OOP</code> (Object-Oriented Programming)</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 2: Core AI / ML / NLP Skills (Weeks 5–10)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn basics of Machine Learning: <code class="bg-gray-100 px-1 py-0.5 rounded">scikit-learn</code>, <code class="bg-gray-100 px-1 py-0.5 rounded">NumPy</code>, <code class="bg-gray-100 px-1 py-0.5 rounded">Pandas</code></li>
+                        <li>Understand Natural Language Processing (NLP) using <code class="bg-gray-100 px-1 py-0.5 rounded">spaCy</code> or <code class="bg-gray-100 px-1 py-0.5 rounded">NLTK</code></li>
+                        <li>Train and evaluate models (classification, text generation, intent recognition)</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 3: LLMs & Foundation Models (Weeks 11–14)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Understand how Large Language Models (LLMs) work</li>
+                        <li>Use <code class="bg-gray-100 px-1 py-0.5 rounded">OpenAI API</code>, <code class="bg-gray-100 px-1 py-0.5 rounded">Hugging Face Transformers</code></li>
+                        <li>Learn Prompt Engineering to control AI output</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 4: Tools & Frameworks (Weeks 15–18)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Use <code class="bg-gray-100 px-1 py-0.5 rounded">LangChain</code> or <code class="bg-gray-100 px-1 py-0.5 rounded">Haystack</code> for AI agent memory & chaining</li>
+                        <li>Explore <code class="bg-gray-100 px-1 py-0.5 rounded">Vector Databases</code> like Pinecone or ChromaDB</li>
+                        <li>Voice AI: Work with <code class="bg-gray-100 px-1 py-0.5 rounded">SpeechRecognition</code> and <code class="bg-gray-100 px-1 py-0.5 rounded">gTTS</code> or <code class="bg-gray-100 px-1 py-0.5 rounded">ElevenLabs</code></li>
+                    </ul>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 5: Build Smart Agents (Weeks 19–22)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Create personal assistant chatbot with memory</li>
+                        <li>Build voice-enabled assistant</li>
+                        <li>Use APIs like weather, calendar, search in agents</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 6 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-pink-700 border-b pb-2">Step 6: Web + Deployment (Weeks 23–26)</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Use <code class="bg-gray-100 px-1 py-0.5 rounded">Flask</code> or <code class="bg-gray-100 px-1 py-0.5 rounded">FastAPI</code> for backend</li>
+                        <li>Build frontend using <code class="bg-gray-100 px-1 py-0.5 rounded">React</code> or <code class="bg-gray-100 px-1 py-0.5 rounded">HTML + JS</code></li>
+                        <li>Deploy using <code class="bg-gray-100 px-1 py-0.5 rounded">Render</code>, <code class="bg-gray-100 px-1 py-0.5 rounded">Vercel</code>, or <code class="bg-gray-100 px-1 py-0.5 rounded">Docker</code></li>
+                    </ul>
+                </div>
+                
+                <!-- Bonus -->
+                <div class="bg-pink-50 border-l-4 border-pink-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-pink-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-pink-800">Bonus: Tools, Skills & Projects</h3>
+                            <div class="mt-2 text-sm text-pink-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Git & GitHub</li>
+                                    <li>Basic Linux CLI skills</li>
+                                    <li>Build projects: Virtual AI assistant, Slack/Discord Bot, Customer Support Bot</li>
+                                    <li>Publish portfolio + document your process</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IT Professional Roadmap -->
+        <section id="it-pro" class="mb-16 bg-white rounded-xl shadow-md overflow-hidden roadmap-card">
+            <div class="p-6 md:p-8">
+                <div class="flex items-center mb-6">
+                    <div class="bg-gray-100 p-3 rounded-lg mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800">IT Professional Roadmap</h2>
+                </div>
+                
+                <!-- Weeks 1-4 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 1–4: IT Fundamentals & Computer Hardware</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Understand computer components: CPU, RAM, storage, motherboard</li>
+                        <li>Learn about peripherals: printers, scanners, input/output devices</li>
+                        <li>Study basic computer assembly and troubleshooting</li>
+                        <li>Get familiar with operating systems (Windows & Linux basics)</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 5-8 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 5–8: Networking Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn networking concepts: IP addressing, DNS, DHCP</li>
+                        <li>Understand network devices: routers, switches, firewalls</li>
+                        <li>Basics of wired and wireless networking</li>
+                        <li>Set up a small home or lab network</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 9-12 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 9–12: System Administration Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn user and group management in Windows and Linux</li>
+                        <li>Understand file systems and permissions</li>
+                        <li>Explore system updates, patching, and backups</li>
+                        <li>Practice using command line and PowerShell basics</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 13-16 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 13–16: IT Security Fundamentals</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Understand cybersecurity basics: threats, vulnerabilities, CIA triad</li>
+                        <li>Learn about antivirus, firewalls, and endpoint protection</li>
+                        <li>Basics of encryption and secure passwords</li>
+                        <li>Explore security policies and best practices</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 17-20 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 17–20: Cloud & Virtualization Basics</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Understand cloud computing models: IaaS, PaaS, SaaS</li>
+                        <li>Learn basics of AWS, Azure, or Google Cloud Platform</li>
+                        <li>Introduction to virtualization with VMware or VirtualBox</li>
+                        <li>Deploy simple virtual machines and cloud instances</li>
+                    </ul>
+                </div>
+                
+                <!-- Weeks 21-24 -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Week 21–24: Professional Skills & Certifications</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Learn IT project management basics</li>
+                        <li>Develop communication and troubleshooting skills</li>
+                        <li>Prepare for certifications like CompTIA A+, Network+, or Linux+</li>
+                        <li>Build a resume and LinkedIn profile for IT roles</li>
+                    </ul>
+                </div>
+                
+                <!-- Summary Table -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-700 border-b pb-2">Summary Table</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Weeks</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Focus Areas</th>
+                                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Key Outcomes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">1–4</td>
+                                    <td class="px-6 py-4">Hardware & OS Basics</td>
+                                    <td class="px-6 py-4">Understand computer components and OS basics</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">5–8</td>
+                                    <td class="px-6 py-4">Networking Fundamentals</td>
+                                    <td class="px-6 py-4">Set up and understand networks</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">9–12</td>
+                                    <td class="px-6 py-4">System Administration</td>
+                                    <td class="px-6 py-4">Manage users, files, and system updates</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">13–16</td>
+                                    <td class="px-6 py-4">IT Security</td>
+                                    <td class="px-6 py-4">Apply security best practices</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">17–20</td>
+                                    <td class="px-6 py-4">Cloud & Virtualization</td>
+                                    <td class="px-6 py-4">Deploy virtual machines and cloud resources</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="px-6 py-4 whitespace-nowrap font-medium">21–24</td>
+                                    <td class="px-6 py-4">Professional Skills & Certification</td>
+                                    <td class="px-6 py-4">Prepare for IT jobs and certifications</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- Tips -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-5 w-5 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-3">
+                            <h3 class="text-sm font-medium text-yellow-800">Tips for Success</h3>
+                            <div class="mt-2 text-sm text-yellow-700">
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Practice hands-on with real hardware and virtual labs</li>
+                                    <li>Document your learning and projects</li>
+                                    <li>Join IT forums and communities for support</li>
+                                    <li>Keep updated with the latest tech trends and tools</li>
+                                    <li>Prepare for certifications with official study guides</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Career Paths -->
+        <section class="mb-16">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6">Other Career Path Roadmaps</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Data Scientist -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-3 text-blue-600">Data Scientist</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-sm text-gray-700">
+                        <li><strong>Weeks 1–4:</strong> Learn Python, statistics basics, data visualization</li>
+                        <li><strong>Weeks 5–8:</strong> Data cleaning, Pandas, NumPy, exploratory data analysis</li>
+                        <li><strong>Weeks 9–12:</strong> Machine learning basics, scikit-learn, regression, classification</li>
+                        <li><strong>Weeks 13–16:</strong> Advanced ML, neural networks, TensorFlow/PyTorch intro</li>
+                        <li><strong>Weeks 17–20:</strong> Big data tools, SQL, data pipelines</li>
+                        <li><strong>Weeks 21–24:</strong> Projects, portfolio, Kaggle competitions, interview prep</li>
+                    </ul>
+                </div>
+                
+                <!-- Cloud Engineer -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-3 text-blue-600">Cloud Engineer</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-sm text-gray-700">
+                        <li><strong>Weeks 1–4:</strong> Basics of cloud computing and virtualization</li>
+                        <li><strong>Weeks 5–8:</strong> Learn AWS, Azure, or GCP core services</li>
+                        <li><strong>Weeks 9–12:</strong> Understand networking and security in cloud</li>
+                        <li><strong>Weeks 13–16:</strong> Containerization (Docker) and orchestration (Kubernetes)</li>
+                        <li><strong>Weeks 17–20:</strong> Infrastructure as Code (Terraform, CloudFormation)</li>
+                        <li><strong>Weeks 21–24:</strong> Build projects and prepare for certifications</li>
+                    </ul>
+                </div>
+                
+                <!-- UX/UI Designer -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-3 text-blue-600">UX/UI Designer</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-sm text-gray-700">
+                        <li><strong>Weeks 1–4:</strong> Design principles and color theory</li>
+                        <li><strong>Weeks 5–8:</strong> Wireframing and prototyping tools (Figma, Adobe XD)</li>
+                        <li><strong>Weeks 9–12:</strong> User research and usability testing</li>
+                        <li><strong>Weeks 13–16:</strong> Interactive design and animations</li>
+                        <li><strong>Weeks 17–20:</strong> Responsive design and accessibility</li>
+                        <li><strong>Weeks 21–24:</strong> Build portfolio and collaborate with developers</li>
+                    </ul>
+                </div>
+                
+                <!-- DevOps Engineer -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-lg font-semibold mb-3 text-blue-600">DevOps Engineer</h3>
+                    <ul class="list-disc pl-5 space-y-1 text-sm text-gray-700">
+                        <li><strong>Weeks 1–4:</strong> Linux basics, shell scripting</li>
+                        <li><strong>Weeks 5–8:</strong> CI/CD pipelines with Jenkins, GitLab CI</li>
+                        <li><strong>Weeks 9–12:</strong> Configuration management (Ansible, Chef, Puppet)</li>
+                        <li><strong>Weeks 13–16:</strong> Container technologies (Docker), orchestration (Kubernetes)</li>
+                        <li><strong>Weeks 17–20:</strong> Monitoring and logging tools (Prometheus, ELK stack)</li>
+                        <li><strong>Weeks 21–24:</strong> Cloud automation and certification prep</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-12 pt-8 border-t border-gray-200 text-center text-gray-500 text-sm">
+            <p>© 2023 24-Week Tech Roadmaps. All roadmaps are suggestions and can be adapted based on individual needs.</p>
+            <p class="mt-2">Designed by <a href="https://wakeupit.netlify.app/">WakeUpIT Technology</a> </p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation pills
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Update active state
+                document.querySelectorAll('.nav-pill').forEach(pill => {
+                    pill.classList.remove('active');
+                });
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
